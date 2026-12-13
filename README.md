@@ -46,3 +46,9 @@ DeviseTrack-Pro/
 │
 └── tests/                        # Tests unitaires
     └── test_calculations.py      # Tests des fonctions de calcul
+
+## Auteur
+
+**Mohamed El Addouti**
+- GitHub : [@MOHAMEDELADDOUTI77](https://github.com/MOHAMEDELADDOUTI77)
+- LinkedIn : [Mohamed El Addouti](https://linkedin.com/in/mohamed-el-addouti)
